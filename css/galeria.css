@@ -1,0 +1,14 @@
+/* ---------- galeria de editorial (aba Projetos) ---------- */
+/* Colunas em vez de grade: as fotos têm proporções diferentes
+   (retrato e quase quadrado), e colunas encaixam sem cortar nenhuma. */
+.gallery{columns:3;column-gap:16px}
+.gallery-item{
+  break-inside:avoid;margin:0 0 16px;
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;overflow:hidden;
+}
+.gallery-item img{width:100%;height:auto;display:block}
+.gallery-item a{display:block}
+
+@media(max-width:1080px){.gallery{columns:2}}
+@media(max-width:520px){.gallery{columns:1}}
